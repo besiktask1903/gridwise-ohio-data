@@ -535,13 +535,29 @@
       "entity_name": "Enbridge Gas Ohio",
       "old_rate": 3.517,
       "new_rate": 3.969
+    },
+    {
+      "date": "2026-12-31T00:54:03.530515Z",
+      "type": "utility_sco",
+      "entity_id": "columbia_gas",
+      "entity_name": "Columbia Gas of Ohio",
+      "old_rate": 0.5519,
+      "new_rate": 0.533
+    },
+    {
+      "date": "2026-12-31T00:54:03.530534Z",
+      "type": "utility_sco",
+      "entity_id": "centerpoint",
+      "entity_name": "CenterPoint Energy Ohio",
+      "old_rate": 0.5148,
+      "new_rate": 0.4946
     }
   ],
   "last_known_rates": {
-    "gas_sco_columbia_gas": 0.5519,
+    "gas_sco_columbia_gas": 0.533,
     "gas_sco_duke_energy": 1.061,
     "gas_sco_enbridge": 3.969,
-    "gas_sco_centerpoint": 0.5148,
+    "gas_sco_centerpoint": 0.4946,
     "electric_ptc_aes_ohio": 0.1086,
     "electric_ptc_american_electric_power": 0.1019,
     "electric_ptc_duke_energy_electric": 0.1049,

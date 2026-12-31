@@ -1310,11 +1310,11 @@
     {
       "month": "2026-12",
       "type": "gas",
-      "date": "2026-12-11T05:23:39.905243Z",
+      "date": "2026-12-31T00:54:03.531583Z",
       "rates": {
         "columbia_gas": {
           "name": "Columbia Gas of Ohio",
-          "rate": 0.5519,
+          "rate": 0.533,
           "rate_unit": "CCF"
         },
         "duke_energy": {
@@ -1329,7 +1329,7 @@
         },
         "centerpoint": {
           "name": "CenterPoint Energy Ohio",
-          "rate": 0.5148,
+          "rate": 0.4946,
           "rate_unit": "CCF"
         }
       }
